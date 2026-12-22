@@ -1,0 +1,18 @@
+# secrets and machine dumps: never commit
+key.txt
+*.key
+secrets/
+.env
+# vendor app and data extracted from it (not ours)
+apk/
+*.apk
+# android: keystores, local config, build output
+*.jks
+*.keystore
+keystore.properties
+local.properties
+.gradle/
+build/
+.idea/
+*.iml
+captures/
